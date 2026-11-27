@@ -1,0 +1,56 @@
+<Title>str_credits_msm
+Raw Zebra
+
+<Title>str_credits_main
+Clavi E. Gnat
+
+<Title>str_credits_art
+AstralMSM
+Danudaeye
+Skrepmaks
+Gubashlepp
+ShadowMSM
+
+<Title>str_credits_anim
+Hypnoooooo
+Drummi
+T-Amongus
+Markusima.msm
+Gallium
+KirbyMaster2005
+
+<Title>str_credits_concept
+Danudaeye
+lilsayox3
+mibuxx
+Falak
+
+<Title>str_credits_thanks
+Silly Peashooter
+msm.fan
+soykanduru
+MarcelSock
+galliumanimations
+K4L3b
+Loohcas
+Zewic Zewcat
+Pizzapeperoni
+Nerxk
+kryankovich
+Kue/Larp Zebra
+lenchitos
+Falak
+егорегорегорегорегорегорегорегорегорегорегорегор
+
+<Title>str_credits_bioContest
+epicnebulobfan
+Spike the mike
+WIN_GT
+Silly Peashooter
+SergGames72
+Comfy / MSM
+Composure Hate Prime
+Hymeko
+meloni
+Flipsane
+
