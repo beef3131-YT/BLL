@@ -1376,16 +1376,7 @@ Decoration/Decoration_sign_water
 ;
 MG
 monsters:
-Monsters/Monster_krillby_dof
-Monsters/Monster_mammott
-Monsters/Monster_toejammer
-Monsters/Monster_shellbeat
-Monsters/Monster_gecho
-Monsters/Monster_furcorn
-Monsters/Monster_bowgart
-Monsters/Monster_maw
-Monsters/Monster_potbelly
-Monsters/Monster_varrow
+Monsters/Monster_burrythm_undof Coins=500
 -
 decorations:
 Decoration/Decoration_test
