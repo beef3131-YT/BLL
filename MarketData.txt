@@ -147,6 +147,7 @@ Structures/Structure_bakery
 City
 monsters:
 Monsters/Monster_noggin_young
+Monsters/Monster_tweedle_young
 -
 decorations:
 Decoration/Decoration_test
