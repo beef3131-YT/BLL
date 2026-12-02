@@ -185,10 +185,5 @@ Monsters/Monster_toejammer_young=Monsters/Monster_toejammer 4
 Monsters/Monster_mammott_young=Monsters/Monster_mammott 4
 ;
 MG 8600 4
-Monsters/Monster_krillby_young=Monsters/Monster_krillby_dof 4
-Monsters/Monster_shellbeat_young=Monsters/Monster_shellbeat 4
-Monsters/Monster_potbelly_young=Monsters/Monster_potbelly 4
-Monsters/Monster_maw_young=Monsters/Monster_maw 4
-Monsters/Monster_toejammer_young=Monsters/Monster_toejammer 4
-Monsters/Monster_mammott_young=Monsters/Monster_mammott 4
+Monsters/Monster_noggin_young=Monsters/Monster_burrythm_undof 4
 ;
