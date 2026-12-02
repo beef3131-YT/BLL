@@ -1127,8 +1127,8 @@ str_island_dream_bio=what the actual fwog
 str_island_Ohio=Ohio Island
 str_island_Ohio_bio=Sticking out your Yap for the Handmond\nYour so Plixie\nYour so Caramel\nI just wanna be your Dipster\nFreaking come here\nGive me your Gobstomper
 
-str_island_MG=Magestic Island
-str_island_MG_bio=Magestic Island bio
+str_island_MG=Ethatural Sublet
+str_island_MG_bio=Ethatural Sublet bio
 
 str_island_lvl=Lvl <lvl>
 
