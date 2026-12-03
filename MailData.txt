@@ -1,5 +1,5 @@
 ResetAllAccounts1-dontannounce;everyone;Clear data;Click this here button to reset all your data in case something went wrong! Don't press this unless you have an issue.;icon@exclaim;Clear
 
-tllps-intro;everyone;Welcome to TLLPS!;Heya! Welcome to TLLPS, the private server of the game The Lost Landscapes! Here are some goodies to get you started, but if you want to <color=red>cheat</color>... well! Good luck because you cant!;icon@new;diamonds@100;foodB@500
+tllps-intro;everyone;Welcome to BLL!;Heya! Welcome to BLL, the fanmade SEQUEL to The Lost Landscapes! Here are some goodies to get you started, but if you want to <color=red>cheat</color>... well! Good luck because you cant!;icon@new;diamonds@100;foodB@500
 
 intro2;everyone;Regarding the unofficial links;If you have downloaded BLL anywhere that isn't the official Feebee Cabin Discord Server, do NOT share the link you used but the official discord one (where you should join to get the original version AND to actually support us, unlike those who spread the fake download): https://discord.gg/p7Q9rmJtRj\n\n;icon@eco;diamonds@25
